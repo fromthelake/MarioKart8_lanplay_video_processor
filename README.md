@@ -1,3 +1,14 @@
+# Archived — replaced by MK8DX Video Result Extractor
+
+This repository is no longer maintained.
+
+The active, cleaner and improved version of this project is now here:
+
+https://github.com/fromthelake/mk8dx-video-result-extractor
+
+This old repository is kept available only for historical reference.
+Please use the new repository for all future development, issues and documentation.
+
 # Mario Kart 8 LAN Play Video Processor
 
 This program analyzes recordings of Mario Kart 8 LAN-play tournament sessions and turns the detected race results into Excel output.
