@@ -1,10 +1,10 @@
-# Archived — replaced by MK8DX Video Result Extractor
+# Archived — replaced by MK8DX Ecosystem
 
 This repository is no longer maintained.
 
 The active, cleaner and improved version of this project is now here:
 
-https://github.com/fromthelake/mk8dx-video-result-extractor
+https://github.com/fromthelake/MK8DX-Ecosystem
 
 This old repository is kept available only for historical reference.
 Please use the new repository for all future development, issues and documentation.
